@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuietSpace – BITS Goa</title>
+
+  <meta property="og:title" content="QuietSpace - Find Free Classrooms at BITS Goa" />
+  <meta property="og:description" content="Quickly check which classrooms are free during class gaps (based on the official timetable PDF)." />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>QuietSpace</h1>
+    <h2>BITS Goa – Free Classroom Finder</h2>
+
+    <div class="instructions">
+      <p>Select a <strong>day</strong> and one or more <strong>hour slots</strong> to find available classrooms.</p>
+    </div>
+
+    <div class="controls">
+      <fieldset>
+        <legend>Step 1: Select Day</legend>
+        <label for="daySelect">Day:</label>
+        <select id="daySelect"></select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Step 2: Select Hour(s)</legend>
+        <label>Hours:</label>
+        <div id="hourButtons" class="hour-buttons"></div>
+        <p class="help-text">Click hours to select/deselect. Select multiple hours to find rooms free across the entire period.</p>
+      </fieldset>
+
+      <div class="button-group">
+        <button id="checkBtn" class="btn-primary">Check Availability</button>
+        <button id="clearBtn" class="btn-secondary">Clear Selections</button>
+      </div>
+    </div>
+
+    <div id="result" class="result"></div>
+
+    <footer>
+      <button onclick="window.location.href='about.html'" class="btn-link">About</button>
+    </footer>
+  </div>
+
+  <!-- Data then app logic -->
+  <script src="timetable.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
